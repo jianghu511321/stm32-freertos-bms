@@ -1,0 +1,9 @@
+event,cycle,path,injected_ms,flag_set_ms,trip_delay_ms,cleared_input_ms,flag_reset_ms,release_delay_ms
+cell5_overvoltage,1,bypass,10000,10020,20,12000,12490,490
+cell5_overvoltage,2,bypass,40000,40020,20,42000,42490,490
+cell5_overvoltage,1,firmware,10000,10150,150,12000,12510,510
+cell5_overvoltage,2,firmware,40000,40160,160,42000,42510,510
+ntc2_overtemperature,1,bypass,20000,20020,20,22000,22490,490
+ntc2_overtemperature,2,bypass,50000,50020,20,52000,52490,490
+ntc2_overtemperature,1,firmware,20000,20170,170,22000,22510,510
+ntc2_overtemperature,2,firmware,50000,50170,170,52000,52510,510

@@ -1,0 +1,10 @@
+{"sim_ms":0,"id":1281,"cell01_mv":3743,"cell02_mv":3756,"cell03_mv":3752,"cell04_mv":3748}
+{"sim_ms":0,"id":1282,"cell05_mv":3744,"cell06_mv":3757,"cell07_mv":3753,"cell08_mv":3749}
+{"sim_ms":0,"id":1283,"cell09_mv":3745,"cell10_mv":3758,"cell11_mv":3754,"cell12_mv":3750}
+{"sim_ms":0,"id":1284,"ntc1_dC":180,"ntc2_dC":183,"ntc3_dC":186,"ntc4_dC":189}
+{"sim_ms":0,"id":1285,"current_dA":1000,"seq":0,"crc16":17951}
+{"sim_ms":10,"id":1281,"cell01_mv":3750,"cell02_mv":3746,"cell03_mv":3759,"cell04_mv":3755}
+{"sim_ms":10,"id":1282,"cell05_mv":3751,"cell06_mv":3747,"cell07_mv":3743,"cell08_mv":3756}
+{"sim_ms":10,"id":1283,"cell09_mv":3752,"cell10_mv":3748,"cell11_mv":3744,"cell12_mv":3757}
+{"sim_ms":10,"id":1284,"ntc1_dC":180,"ntc2_dC":183,"ntc3_dC":186,"ntc4_dC":189}
+{"sim_ms":10,"id":1285,"current_dA":999,"seq":1,"crc16":45580}

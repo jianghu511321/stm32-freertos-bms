@@ -1,0 +1,48 @@
+{
+  "mode": "Linux userspace, wrapped SocketCAN I/O, single-thread ring",
+  "commit": "67ba150ae8efa89380f7a17f602209c9de179c1c",
+  "ring_extracted_sha256": "f629d8fc7980aaba0146b26b15a5ec30856e7cb6f026de01e7f44b3cd65c484e",
+  "gateway": {
+    "conformance_passed": 19,
+    "behavior_probes": 2,
+    "missing_slot_no_output_cases": 8,
+    "one_bit_payload_change_emitted": true,
+    "full_duplicate_emits_twice": true,
+    "can_filter_arguments_checked": 8
+  },
+  "integration": {
+    "frames": 300000,
+    "frames_per_snapshot": 8,
+    "records": 37500,
+    "signals_per_snapshot": 17,
+    "measurement_values_checked": 637500,
+    "measurement_mismatches": 0,
+    "full_record_mismatches": 0,
+    "record_counts_by_fault_bitmask": {
+      "0": 31630,
+      "1": 3062,
+      "4": 2808
+    },
+    "sha256": {
+      "frames.txt": "9482ec131bb3d3173b9b512b6ad2d38ffe40ee91f17f0edc96694b92902a8f3c",
+      "reference.csv": "204d99a0619217d59ccb429bd1f6dd11ca626056acb8215470e4678783976458",
+      "gateway.jsonl": "d5664a9cb63bfa3a17003ee5d3f45f9481813b71cc3346c965ff81b3f126ef5f"
+    }
+  },
+  "ring": {
+    "cases": 8,
+    "records_verified": 775,
+    "capacity": 128,
+    "example_300": {
+      "received": 300,
+      "overwritten": 172,
+      "buffered": 128,
+      "capacity": 128,
+      "first_index": 172,
+      "last_index": 299,
+      "timestamp_and_data_order": "pass"
+    },
+    "time_source": "synthetic",
+    "concurrency": "none"
+  }
+}

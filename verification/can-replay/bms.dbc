@@ -1,0 +1,52 @@
+VERSION "BMS synthetic replay 1.0"
+
+NS_ :
+    CM_
+    BA_DEF_
+    BA_
+    BA_DEF_DEF_
+
+BS_:
+
+BU_: BMS Gateway
+
+BO_ 1281 Cells01To04: 8 BMS
+ SG_ Cell01_V : 0|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell02_V : 16|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell03_V : 32|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell04_V : 48|16@1+ (0.001,0) [0|65.535] "V" Gateway
+
+BO_ 1282 Cells05To08: 8 BMS
+ SG_ Cell05_V : 0|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell06_V : 16|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell07_V : 32|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell08_V : 48|16@1+ (0.001,0) [0|65.535] "V" Gateway
+
+BO_ 1283 Cells09To12: 8 BMS
+ SG_ Cell09_V : 0|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell10_V : 16|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell11_V : 32|16@1+ (0.001,0) [0|65.535] "V" Gateway
+ SG_ Cell12_V : 48|16@1+ (0.001,0) [0|65.535] "V" Gateway
+
+BO_ 1284 Temperatures: 8 BMS
+ SG_ NTC1_C : 0|16@1- (0.1,0) [-3276.8|3276.7] "degC" Gateway
+ SG_ NTC2_C : 16|16@1- (0.1,0) [-3276.8|3276.7] "degC" Gateway
+ SG_ NTC3_C : 32|16@1- (0.1,0) [-3276.8|3276.7] "degC" Gateway
+ SG_ NTC4_C : 48|16@1- (0.1,0) [-3276.8|3276.7] "degC" Gateway
+
+BO_ 1285 PackAndIntegrity: 8 BMS
+ SG_ PackCurrent_A : 0|16@1- (0.1,0) [-3276.8|3276.7] "A" Gateway
+ SG_ Sequence : 16|32@1+ (1,0) [0|4294967295] "" Gateway
+ SG_ CRC16 : 48|16@1+ (1,0) [0|65535] "" Gateway
+
+CM_ "Synthetic BMS telemetry. Signal ranges describe the encoding. All five frames form one sample.";
+CM_ SG_ 1285 Sequence "Sample number modulo 2^32, starting at zero.";
+CM_ SG_ 1285 CRC16 "CRC-16/CCITT-FALSE over the first 38 payload bytes in ascending CAN ID order, excluding CAN headers and this field.";
+
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+BA_DEF_DEF_ "GenMsgCycleTime" 0;
+BA_ "GenMsgCycleTime" BO_ 1281 10;
+BA_ "GenMsgCycleTime" BO_ 1282 10;
+BA_ "GenMsgCycleTime" BO_ 1283 10;
+BA_ "GenMsgCycleTime" BO_ 1284 10;
+BA_ "GenMsgCycleTime" BO_ 1285 10;

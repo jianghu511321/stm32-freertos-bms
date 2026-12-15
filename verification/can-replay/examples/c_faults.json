@@ -1,0 +1,23 @@
+{
+  "encoder": "c",
+  "simulated_seconds": 600,
+  "period_ms": 10,
+  "pacing": "accelerated",
+  "scenario": "faults",
+  "signals": 17,
+  "generated_frames": 300000,
+  "omitted_before_send": 600,
+  "bit_flips_before_send": 600,
+  "tx_frames": 299400,
+  "rx_frames": 299400,
+  "decoded_frames": 299400,
+  "decoded_values": 1017600,
+  "incomplete_or_unordered": 600,
+  "crc_error": 600,
+  "sequence_error": 0,
+  "accepted_records": 58800,
+  "logged_values": 999600,
+  "transport": "unix-datagram",
+  "frame_log_bytes": 26469213,
+  "cycle_log_bytes": 18866127
+}

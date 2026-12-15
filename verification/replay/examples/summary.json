@@ -1,0 +1,42 @@
+{
+  "mode": "NEW offline comparison, five frames per sample, user-defined C encoder and Python decoder",
+  "source_of_sensor_and_filter": "67ba150ae8efa89380f7a17f602209c9de179c1c",
+  "frames": 300000,
+  "records": 60000,
+  "matched_measurements": 1020000,
+  "measurement_mismatches": 0,
+  "drop_detected": 600,
+  "single_bit_detected": 600,
+  "unaffected_controls": 58800,
+  "false_alerts": 0,
+  "per_slot": {
+    "drop0": 120,
+    "drop1": 120,
+    "drop2": 120,
+    "drop3": 120,
+    "drop4": 120,
+    "flip0": 80,
+    "flip1": 140,
+    "flip2": 140,
+    "flip3": 144,
+    "flip4": 96
+  },
+  "encoding": "UTF-8 with LF, uncompressed",
+  "streams": {
+    "frames.log": {
+      "bytes": 11945000,
+      "sha256": "43effd79318b447f3ab708c23d233fe29d8e3f0ca104c3fce4ccab146d90ef7a"
+    },
+    "snapshots.jsonl": {
+      "bytes": 9521279,
+      "sha256": "1e7183a21afbd69fd6a16a95343cc5297e3ace2f271e79de2f50e125f9deac37"
+    },
+    "reference.csv": {
+      "bytes": 5621279,
+      "sha256": "435beaceacfb07d8102113f6a6a2a7bad31ccc3a0c4b61b862813058d25014c9"
+    }
+  },
+  "binary_payload_bytes": 2400000,
+  "reduction_pct_vs_candump_style_text": 20.290674,
+  "increase_pct_vs_payload": 296.719958
+}

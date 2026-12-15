@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.DS_Store
+firmware/test_bms_pack
+runs/
+.venv/
+reference/
